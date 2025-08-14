@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ExpenseTracker_Final/static/css/main.3bbd1edf.css",
+    "main.js": "/ExpenseTracker_Final/static/js/main.beccb37e.js",
+    "static/media/edit.png": "/ExpenseTracker_Final/static/media/edit.21622d04ce8af31a7190.png",
+    "static/media/trash-bin.png": "/ExpenseTracker_Final/static/media/trash-bin.e2d7a73c365ba8d4c545.png",
+    "index.html": "/ExpenseTracker_Final/index.html",
+    "main.3bbd1edf.css.map": "/ExpenseTracker_Final/static/css/main.3bbd1edf.css.map",
+    "main.beccb37e.js.map": "/ExpenseTracker_Final/static/js/main.beccb37e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3bbd1edf.css",
+    "static/js/main.beccb37e.js"
+  ]
+}
